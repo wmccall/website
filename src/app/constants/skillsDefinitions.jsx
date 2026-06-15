@@ -1,6 +1,6 @@
 import React from 'react';
 
-import Emoji from 'a11y-react-emoji';
+import Emoji from '../components/Emoji';
 
 import WordLink from '../components/WordLink';
 import { skillObjects } from './skills';

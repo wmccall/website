@@ -1,5 +1,18 @@
 @charset 'UTF-8';
 
+@use './variables' as *;
+
+// components
+@use './components/wordLink';
+@use './components/definition';
+@use './components/discussion';
+@use './components/media';
+
+// pages
+@use './pages/base';
+@use './pages/home';
+@use './pages/tagPage';
+
 @font-face {
   font-family: 'Droid Sans Mono';
   font-style: normal;
@@ -10,19 +23,6 @@
     url(../fonts/DroidSansMono-webfont.svg) format('svg'),
     url(../fonts/DroidSansMono-webfont.eot) format('eot');
 }
-
-@import './variables';
-
-// components
-@import './components/wordLink';
-@import './components/definition';
-@import './components/discussion';
-@import './components/media';
-
-// pages
-@import './pages/base';
-@import './pages/home';
-@import './pages/tagPage';
 
 .heart {
   color: $variable-red;

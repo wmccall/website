@@ -1,7 +1,12 @@
 import React from 'react';
 import { PropTypes } from 'prop-types';
 import Gallery from 'react-grid-gallery';
-import SpotifyPlayer from 'react-spotify-player';
+import * as ReactSpotifyPlayer from 'react-spotify-player';
+
+// react-spotify-player's CJS default export gets double-wrapped by Vite's
+// dependency optimizer, so unwrap whichever layer actually holds the component.
+const SpotifyPlayer =
+  ReactSpotifyPlayer.default.default || ReactSpotifyPlayer.default;
 
 import { skillPageData } from '../../constants/skillsDefinitions';
 import { interestPageData } from '../../constants/interestsDefinitions';

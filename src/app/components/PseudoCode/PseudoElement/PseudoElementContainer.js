@@ -12,7 +12,4 @@ const mapDispatchToProps = {
   goForwardPage: ViewsActions.goForwardPage,
 };
 
-export default connect(
-  mapStateToProps,
-  mapDispatchToProps,
-)(PseudoElement);
+export default connect(mapStateToProps, mapDispatchToProps)(PseudoElement);

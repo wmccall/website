@@ -1,3 +1,5 @@
+@use '../variables' as *;
+
 $profile-image-height: 35vh;
 $blur-level: calc(9px + 0.3vw);
 $border-length: 0.3vh;
@@ -177,7 +179,6 @@ $click-margin-top: 0.7vh;
         flex-wrap: wrap;
         align-self: flex-start;
         user-select: none;
-        display: flex;
         padding: 0 3px 0 3px;
 
         button,

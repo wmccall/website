@@ -1,4 +1,4 @@
-import produce from 'immer';
+import { produce } from 'immer';
 import allWords from '../../constants/allWords';
 import {
   SET_HOVER_CATEGORY,
